@@ -2,7 +2,7 @@
 
 **Fix the gap. Keep the evidence.**
 
-- [Recorded, read-only demo](index.html) — no public model or write endpoints.
+- [Recorded, read-only demo](https://maivinh2507.github.io/shift-handoff-guard-hackmas/) — no public model or write endpoints.
 - [Complete verified source bundle](Shift_Handoff_Guard_Hackmas_Public_Candidate.zip) — extract this ZIP to access all Python source, fixtures, tests, docs and evidence. It contains the exact source tested in the private Fly Sprite; the demo link contains scrubbed static proof.
 
 Built 27 December 2026. 21/21 integration and mock adapter tests passed on the Sprite; one real native Gemini connector generation returned `gemini-3.5-flash-lite`, 461 total tokens. All records are synthetic.
@@ -51,7 +51,7 @@ The output is one self-contained HTML file: no JavaScript, forms, buttons, model
 
 Public export is permitted only when **every stored payload exactly matches one of the three built-in fictional fixtures** (after timestamp normalization). Any custom or unverified record blocks the export entirely; a separate demo database is required. There is no “trust me” flag that silently labels arbitrary private input as synthetic.
 
-If publishing is later approved, publish **only** that `index.html`, never the repository or database directory as a static web root. Source code and public demo may be separate destinations. No publishing has occurred here.
+The [public read-only demo](https://maivinh2507.github.io/shift-handoff-guard-hackmas/) is the recorded evidence from the private Fly Sprite run on 27 December 2026. It is static and does not trigger model calls. Publish only the scrubbed demo HTML; never publish a database, credentials or private records.
 
 ## Tests
 
@@ -113,9 +113,11 @@ read-only single-file HTML export
 - Built-in demo is fictional. Do not import company logs, names, mail, production records or secrets. Custom local input is explicitly `user_supplied_unverified` and cannot be publicly exported.
 - Local server is loopback-only with Host/Origin/token checks and a 64 KiB request body limit. It is not hardened for hostile production use. Do not bypass the bind or expose it using a public reverse proxy.
 - SQLite is not encrypted; use a protected local directory/volume, appropriate file permissions and backups. No remote synchronization or retention enforcement is implemented.
-- No model dependency, model API request, cloud resource, subscription or payment was created. Local execution consumes only the computer's own resources.
-- A future Sprite needs persistent storage, authenticated private access, verified actual free credits and connector entitlement, and an explicit cost stop before any cloud operation. See `docs/CONNECTOR_GATE.md`.
+- Local replay requires no model dependency, API request or cloud resource. The completed private Sprite test used one real native Gemini connector call on synthetic data; no paid subscription or payment was required.
+- Any future Sprite run still requires private access, verified free entitlement and an explicit cost stop. See `docs/CONNECTOR_GATE.md` for the pre-run safeguards.
 
-## Limitations / next eligibility gate
+## Verified Hack-mas run and limitations
 
-The prototype is a useful deterministic component, but **does not yet meet the contest's live Sprite + connector requirement**. Next: verify an account's actual free entitlement, run this original code on a private Sprite, make one bounded real connector/model call with synthetic data, preserve actual response/usage metadata, then validate restart persistence there. No public claim of those steps until evidence exists.
+On 27 December 2026, Shift Handoff Guard ran on a private Fly Sprite and made one real native Gemini Sprites connector call using synthetic input (`gemini-3.5-flash-lite`, 266 input + 195 output = 461 tokens). The integration and mock adapter tests passed 21/21, and restart persistence was verified on the Sprite. The model explained the deterministic findings; it did not change the ledger or invent an owner.
+
+The public demo is a read-only recording, not a continuously running public agent or inference endpoint. Local replay requires no credentials. No organizer acceptance or prize outcome is claimed.
